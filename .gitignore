@@ -6,3 +6,14 @@ build/
 app/build/
 gradle-8.2/
 *.hprof
+.gradle/
+.idea/
+*.iml
+local.properties
+build/
+app/build/
+app/.cxx/
+gradle-8.2/
+gradle-8.2-bin.zip
+*.hprof
+*.apk
